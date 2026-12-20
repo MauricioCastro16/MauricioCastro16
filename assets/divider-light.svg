@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#BAE6FD" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="1" />
+      <stop offset="70%" stop-color="#BAE6FD" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .node-pulse {
+        animation: np 3.2s ease-in-out infinite;
+        transform-origin: 450px 12px;
+      }
+      @keyframes np {
+        0%, 100% { opacity: 1; transform: scale(1) rotate(45deg); }
+        50% { opacity: 0.55; transform: scale(0.82) rotate(45deg); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .node-pulse { animation: none; transform: rotate(45deg); }
+      }
+    </style>
+  </defs>
+  <line x1="20" y1="12" x2="880" y2="12" stroke="url(#div-l)" stroke-width="1.2" />
+  <circle cx="432" cy="12" r="2" fill="#7DD3FC" />
+  <rect x="446.5" y="8.5" width="7" height="7" rx="1.2" fill="#0EA5E9" class="node-pulse" />
+  <circle cx="468" cy="12" r="2" fill="#7DD3FC" />
+</svg>

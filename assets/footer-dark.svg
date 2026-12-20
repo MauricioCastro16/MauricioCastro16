@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 92" width="900" height="92" role="img" aria-label="Mauricio Nicolás Castro - Software limpio, visión artificial y ciencia abierta">
+  <defs>
+    <linearGradient id="fbg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#0C2035" />
+    </linearGradient>
+    <clipPath id="fclip-d">
+      <rect x="1" y="1" width="898" height="90" rx="14" />
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .fw1 { animation: fdrift1 16s linear infinite; }
+      .fw2 { animation: fdrift2 11s linear infinite; }
+      @keyframes fdrift1 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-450px); }
+      }
+      @keyframes fdrift2 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-300px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .fw1, .fw2 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fclip-d)">
+    <rect x="0" y="0" width="900" height="92" fill="url(#fbg-d)" />
+
+    <g class="fw1" opacity="0.3">
+      <path d="M 0 68 Q 112.5 56 225 68 T 450 68 T 675 68 T 900 68 T 1125 68 T 1350 68 L 1350 96 L 0 96 Z" fill="#0284C7" />
+    </g>
+    <g class="fw2" opacity="0.24">
+      <path d="M 0 76 Q 75 66 150 76 T 300 76 T 450 76 T 600 76 T 750 76 T 900 76 T 1050 76 T 1200 76 L 1200 96 L 0 96 Z" fill="#38BDF8" />
+    </g>
+
+    <text x="450" y="34" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#7DD3FC">Construyendo software limpio, visión artificial y ciencia abierta</text>
+    <text x="450" y="54" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">MauricioCastro16 · Resistencia, Chaco, Argentina</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="90" rx="14" fill="none" stroke="#1E3A5F" stroke-width="1.2" />
+</svg>
