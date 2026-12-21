@@ -36,8 +36,8 @@
       <path d="M 0 76 Q 75 66 150 76 T 300 76 T 450 76 T 600 76 T 750 76 T 900 76 T 1050 76 T 1200 76 L 1200 96 L 0 96 Z" fill="#38BDF8" />
     </g>
 
-    <text x="450" y="34" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#7DD3FC">Construyendo software limpio, visión artificial y ciencia abierta</text>
-    <text x="450" y="54" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">MauricioCastro16 · Resistencia, Chaco, Argentina</text>
+    <text x="450" y="34" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#7DD3FC">Construyendo software limpio, tecnología y ciencia abierta</text>
+    <text x="450" y="54" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">MauricioCastro16 · Resistencia, Chaco. Argentina</text>
   </g>
 
   <rect x="1" y="1" width="898" height="90" rx="14" fill="none" stroke="#1E3A5F" stroke-width="1.2" />
