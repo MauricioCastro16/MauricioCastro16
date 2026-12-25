@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 92" width="900" height="92" role="img" aria-label="Mauricio Nicolás Castro - Software limpio, visión artificial y ciencia abierta">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 92" width="900" height="92" role="img" aria-label="Mauricio Nicolás Castro - Construyendo, creando e innovando en software, tecnología y ciencia">
   <defs>
     <linearGradient id="fbg-d" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0D1117" />
@@ -36,7 +36,7 @@
       <path d="M 0 76 Q 75 66 150 76 T 300 76 T 450 76 T 600 76 T 750 76 T 900 76 T 1050 76 T 1200 76 L 1200 96 L 0 96 Z" fill="#38BDF8" />
     </g>
 
-    <text x="450" y="34" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#7DD3FC">Construyendo software limpio, tecnología y ciencia abierta</text>
+    <text x="450" y="34" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#7DD3FC">Construyendo, creando e innovando en software, tecnología y ciencia</text>
     <text x="450" y="54" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">MauricioCastro16 · Resistencia, Chaco. Argentina</text>
   </g>
 
