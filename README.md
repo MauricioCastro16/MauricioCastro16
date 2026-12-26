@@ -17,7 +17,7 @@
 <br />
 
 <a href="https://mauriciocastro.vercel.app">
-  <img src="https://img.shields.io/badge/Archivo_Documental_%26_CV-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Archivo Documental y CV" />
+  <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/mauricio-nicol%C3%A1s-castro-5342092b8/">
   <img src="https://img.shields.io/badge/LinkedIn-0369A1?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
@@ -25,7 +25,6 @@
 <a href="mailto:castromauricionicolas@hotmail.com">
   <img src="https://img.shields.io/badge/Contacto-0EA5E9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=MauricioCastro16&label=Visitas&color=38BDF8&style=for-the-badge" alt="Contador de visitas" />
 
 </div>
 
@@ -37,13 +36,13 @@
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
-## Sobre mí
+## <img src="./assets/icons/user.svg" width="20" height="20" align="absmiddle" alt="" /> Sobre mí
 
-**Ingeniero en Sistemas de Información** graduado en la **Universidad Tecnológica Nacional (UTN FRRe)** con foco en ingeniería de software full-stack, visión artificial y ciencia de datos aplicada.
+**Ingeniero en Sistemas de Información** graduado en la **Universidad Tecnológica Nacional (UTN FRRe)** con foco en desarrollo full-stack, visión artificial aplicada y ciencia de datos.
 
-- **Investigación aplicada (CInApTIC):** **Investigador Categoría G (UTN)** y becario **BAR – SCYT** (`2024`, `2025`, `2026`, desempeño **Excelente**), desarrollando sistemas de visión por computadora de bajo costo para caracterización morfológica agroindustrial (granos de arroz en articulación con INTA Sáenz Peña y semillas de algodón).
+- **Investigación aplicada (CInApTIC):** **Investigador Categoría G (UTN)** y becario **BAR – SCYT** (`2024`, `2025`, `2026`, desempeño **Excelente**), desarrollando herramientas accesibles de visión por computadora para caracterización morfológica agroindustrial (granos de arroz en articulación con INTA Sáenz Peña y semillas de algodón).
 - **Docencia y laboratorio (UTN FRRe):** **Ayudante de Trabajos Prácticos de 2da** (Auxiliar de Laboratorio de Informática), designado por orden de mérito en concurso público.
-- **Desarrollo de software:** Sistemas **Full-Stack Web**, aplicaciones **Multiplataforma (Desktop C++/Qt 6, Mobile Kotlin Multiplatform y Web Wasm)**, **Ciencia de Datos / IA (ML, RAG, agentes)**, pipelines **CI/CD**, plataformas **GIS** y soluciones **IoT**.
+- **Desarrollo de software:** Experiencia construyendo productos web, aplicaciones multiplataforma, plataformas de datos e IA aplicada, pipelines de integración continua y soluciones IoT.
 - **Comunidad académica:** Integrante de comité organizador de simposios, miembro **IEEE / IEEE Computer Society** y autor en congresos nacionales e internacionales.
 
 <br />
@@ -54,28 +53,27 @@
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
-## Investigación y Reconocimientos
+## <img src="./assets/icons/award.svg" width="20" height="20" align="absmiddle" alt="" /> Investigación y Reconocimientos
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Investigador Categoría G · UTN</strong><br />
+      <img src="./assets/icons/microscope.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Investigador Categoría G · UTN</strong><br />
       <sub>CInApTIC · Res. Rectorado 970/2026 · Becario BAR–SCYT (2024–2026)</sub><br /><br />
       Categorizado en la Carrera de Investigadores en Ciencia y Tecnología de la UTN con evaluaciones globales <strong>Excelente</strong> (2024 y 2025) en visión artificial aplicada.<br /><br />
-      <a href="https://mauriciocastro.vercel.app/d/2026-resolucion-utn-rectorado-investigador-categoria-g">Resolución</a> ·
-      <a href="https://mauriciocastro.vercel.app/d/2025-beca-bar-cinaptic-evaluacion-excelente">Evaluación 2025</a>
+      <a href="https://mauriciocastro.vercel.app/d/2026-resolucion-utn-rectorado-investigador-categoria-g">Resolución</a>
     </td>
     <td width="50%" valign="top">
-      <strong>Premios en Congresos Internacionales</strong><br />
-      <sub>CONPARINF 2024 · 3rd Symposium 2025 · CONPARINF 2026</sub><br /><br />
-      <strong>Mejor Trabajo del Simposio</strong> en Procesamiento de Imágenes (CONPARINF 2024), <strong>Mejor Exposición de Resistencia</strong> (2025) y trabajo destacado entre los mejores de <strong>CONPARINF 2026</strong>.<br /><br />
+      <img src="./assets/icons/trophy.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Premios en Congresos</strong><br />
+      <sub>CONPARINF 2024 · 3rd Symposium 2025 · CONPARINF &amp; CoNaIISI 2026</sub><br /><br />
+      <strong>Mejor Trabajo del Simposio</strong> (CONPARINF 2024), <strong>Mejor Exposición de Resistencia</strong> (2025), trabajo destacado en <strong>CONPARINF 2026</strong> y <strong>3º Mejor Trabajo Extracátedra</strong> en <strong>14° CoNaIISI 2026</strong>.<br /><br />
       <a href="https://mauriciocastro.vercel.app/d/2024-premio-mejor-trabajo-conparinf-herramienta-movil-arroz">Diploma</a> ·
       <a href="https://chacodiapordia.com/investigadores-de-utn-resistencia-destacados-en-el-congreso-paraguayo-de-informatica/">Prensa</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Organización y Membresías</strong><br />
+      <img src="./assets/icons/users.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>Organización y Membresías</strong><br />
       <sub>4th Latin American Symposium 2026 · 14° CoNaIISI 2026 · IEEE</sub><br /><br />
       Integrante del <strong>Comité Organizador</strong> del 4th Symposium (Zacatecas, México), staff técnico en 14° CoNaIISI 2026 y miembro estudiantil de <strong>IEEE</strong> e <strong>IEEE Computer Society</strong>.<br /><br />
       <a href="https://mauriciocastro.vercel.app/d/2026-certificado-comite-organizador-4-simposio-latinoamericano">Comité</a> ·
@@ -83,9 +81,9 @@
       <a href="https://mauriciocastro.vercel.app/d/2026-membresia-ieee-computer-society-miembro-estudiantil">IEEE CS</a>
     </td>
     <td width="50%" valign="top">
-      <strong>1º Puesto · Optimización de Código</strong><br />
+      <img src="./assets/icons/terminal.svg" width="16" height="16" align="absmiddle" alt="" /> <strong>1º Puesto · Optimización de Código</strong><br />
       <sub>Complejidad y Técnicas de Diseño de Algoritmos · UTN FRRe (2024)</sub><br /><br />
-      Primer puesto en competencia algorítmica resolviendo detección de números sociales mediante criba lineal en complejidad <code>O(n)</code> y profiling en Python.<br /><br />
+      Primer puesto en competencia algorítmica resolviendo la detección eficiente de números sociales con reducción drástica de tiempo de cómputo y análisis de rendimiento.<br /><br />
       <a href="https://github.com/MauricioCastro16/complejidad-numeros-sociales">Repositorio</a>
     </td>
   </tr>
@@ -99,7 +97,7 @@
 | Año | Congreso / Evento | Trabajo | Material |
 | :-: | :--- | :--- | :--- |
 | `2026` | **14° CoNaIISI** | *Evaluación de Asistencias de Captura Móvil Mediante Sensores Nativos del Dispositivo para la Caracterización Morfológica de Semillas de Algodón* | [Paper](https://mauriciocastro.vercel.app/d/2026-paper-conaiisi-captura-movil-semillas-de-algodon) · [Certificado](https://mauriciocastro.vercel.app/d/2026-certificado-presentacion-conaiisi-captura-movil-semillas-de-algodon) |
-| `2026` | **14° CoNaIISI** | *De la coordinación informal al registro operativo: un sistema de gestión para el trabajo cotidiano de becarios en laboratorios académicos* | [Paper](https://mauriciocastro.vercel.app/d/2026-paper-conaiisi-sistema-de-gestion-laboratorios) · [Póster](https://mauriciocastro.vercel.app/d/2026-poster-conaiisi-sistema-de-gestion-laboratorios) |
+| `2026` | **14° CoNaIISI** | *De la coordinación informal al registro operativo: un sistema de gestión para el trabajo cotidiano de becarios en laboratorios académicos* — **3º mejor trabajo extracátedra** | [Paper](https://mauriciocastro.vercel.app/d/2026-paper-conaiisi-sistema-de-gestion-laboratorios) · [Póster](https://mauriciocastro.vercel.app/d/2026-poster-conaiisi-sistema-de-gestion-laboratorios) |
 | `2026` | **14° CoNaIISI** | *Loomy: plataforma web de moda circular y probador virtual 3D orientado al consumo sostenible* | [Paper](https://mauriciocastro.vercel.app/d/2026-paper-conaiisi-loomy) · [Póster](https://mauriciocastro.vercel.app/d/2026-poster-conaiisi-loomy) |
 | `2026` | **CONPARINF** | *Desarrollo de una aplicación móvil para el deslintado digital de semillas de algodón mediante visión artificial* — **Destacado entre los mejores trabajos** | [Presentación](https://mauriciocastro.vercel.app/d/2026-presentacion-conparinf-deslintado-digital-semillas-de-algodon) |
 | `2026` | **CAI Pre-Ingeniería** | *Loomy: plataforma de moda circular y probador virtual 3D orientado al consumo sostenible* | [Artículo](https://mauriciocastro.vercel.app/d/2026-paper-concurso-pre-ingenieria-loomy) |
@@ -119,39 +117,43 @@
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
-## Proyectos Destacados
+## <img src="./assets/icons/layers.svg" width="20" height="20" align="absmiddle" alt="" /> Proyectos Destacados
 
+<!-- Nota: Loomy, Gestión de Laboratorios y Visión Artificial corresponden a repositorios privados; no enlazar URLs de GitHub. -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Loomy + Demo LaaS Adodas</strong> <code>Privado</code><br />
-      <sub>Full-Stack 3D · Proyecto Final de Carrera (2026)</sub><br /><br />
-      Plataforma monorepo de moda circular (compra y alquiler) con avatar paramétrico 3D en navegador, probador virtual por capas, guía corporal con MediaPipe, panel B2B, widget embebible LaaS y app Android con Capacitor.<br /><br />
-      <code>React 19</code> <code>Three.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Azure</code><br />
+      <img src="./assets/projects/loomy.png" alt="Loomy — Probador virtual 3D y catálogo de moda circular" width="100%" /><br /><br />
+      <strong>Loomy</strong><br />
+      <sub>Plataforma de Moda Circular y Probador Virtual 3D · 2026</sub><br /><br />
+      Ataca la incertidumbre de talle en el comercio textil combinando compra y alquiler de prendas con un probador virtual 3D en navegador, recomendación de talles por marca, panel de demanda para comercios y widget embebible para tiendas externas.<br /><br />
       <a href="https://mauriciocastro.vercel.app/d/2026-paper-conaiisi-loomy">Paper</a> ·
       <a href="https://mauriciocastro.vercel.app/d/2026-poster-conaiisi-loomy">Póster</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/MauricioCastro16/caba-property-price-advisor"><img src="./assets/projects/loompy.png" alt="LoomPy — Asesor de precios inmobiliarios en CABA" width="100%" /></a><br /><br />
       <a href="https://github.com/MauricioCastro16/caba-property-price-advisor"><strong>LoomPy — Asesor Inmobiliario CABA</strong></a><br />
-      <sub>Ciencia de Datos · ML · RAG · Agentes (2026)</sub><br /><br />
-      Arquitectura Medallion auditada (AWAP) en DuckDB, ML + NLP (<code>MAE 142,28 USD/m²</code>), RAG híbrido en ChromaDB (<code>Hit@k 1,00</code>), Text-to-SQL con guardrails y agente ReAct (Groq) con alertas HITL en Streamlit.<br /><br />
-      <code>Python</code> <code>DuckDB</code> <code>scikit-learn</code> <code>LangChain</code> <code>ChromaDB</code> <code>Docker</code>
+      <sub>Ciencia de Datos, ML y Agentes Conversacionales · 2026</sub><br /><br />
+      Respalda la fijación de precios al captar inmuebles en CABA: unifica y audita fuentes inmobiliarias y geoespaciales, estima rangos sugeridos incorporando texto de avisos y ofrece consultas analíticas, normativa y alertas con supervisión humana.<br /><br />
+      <a href="https://github.com/MauricioCastro16/caba-property-price-advisor">Repositorio</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Gestión de Tareas e Incidencias (UTN)</strong> <code>Privado</code><br />
-      <sub>Full-Stack Serverless · En uso operativo (2026)</sub><br /><br />
-      Plataforma web mobile-first para laboratorios académicos con API REST serverless, control de acceso JWT por roles, replicación de tareas, mapas interactivos, lectura QR, correos y reportes PDF.<br /><br />
-      <code>Vue 3</code> <code>TypeScript</code> <code>Node.js</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Vercel</code><br />
+      <img src="./assets/projects/laboratorios.png" alt="Sistema de gestión operativa de laboratorios UTN" width="100%" /><br /><br />
+      <strong>Gestión de Tareas e Incidencias (UTN)</strong><br />
+      <sub>Operación Diaria de Laboratorios Académicos · 2026</sub><br /><br />
+      Reemplaza la coordinación informal entre turnos de becarios por un registro operativo compartido: centraliza tareas por equipo, planos interactivos por sala, control de fallas, reservas, lectura QR y métricas de seguimiento.<br /><br />
       <a href="https://mauriciocastro.vercel.app/d/2026-paper-conaiisi-sistema-de-gestion-laboratorios">Paper</a> ·
       <a href="https://mauriciocastro.vercel.app/d/2026-poster-conaiisi-sistema-de-gestion-laboratorios">Póster</a>
     </td>
     <td width="50%" valign="top">
-      <strong>Visión Artificial — Desktop &amp; Mobile</strong> <code>Privado</code><br />
-      <sub>I+D CInApTIC · Arroz y Algodón (2024 – 2026)</sub><br /><br />
-      Conteo y medición morfológica en tiempo real (Kalman + algoritmo Húngaro, aceleración GPU CUDA/OpenCL en Qt 6) y contraparte multiplataforma (Android, iOS y Web Wasm) con asistencia por sensores nativos.<br /><br />
-      <code>C++17</code> <code>Qt 6</code> <code>Kotlin Multiplatform</code> <code>OpenCV 4</code> <code>SQLite</code>
+      <img src="./assets/projects/vision-artificial.png" alt="Visión artificial aplicada a granos de arroz y semillas de algodón" width="100%" /><br /><br />
+      <strong>Visión Artificial Agroindustrial — Desktop y Mobile</strong><br />
+      <sub>Investigación Aplicada CInApTIC · 2024 – 2026</sub><br /><br />
+      Automatiza el conteo y la medición morfológica de granos de arroz y semillas de algodón usando hardware accesible, reduciendo tiempos y subjetividad frente al calibre manual mediante captura guiada por sensores, segmentación automática y seguimiento en tiempo real.<br /><br />
+      <a href="https://mauriciocastro.vercel.app/d/2026-paper-conaiisi-captura-movil-semillas-de-algodon">Paper 2026</a> ·
+      <a href="https://mauriciocastro.vercel.app/d/2025-paper-conaiisi-vision-artificial-multiplataforma-arroz">Paper 2025</a>
     </td>
   </tr>
 </table>
@@ -161,14 +163,14 @@
 
 <br />
 
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| [**Dashboard KPIs Residencia**](https://github.com/MauricioCastro16/dashboard-kpis-residencia) | Panel clínico y operativo con CRUD de datasets, filtros multidimensionales, cálculo de KPIs y exportación PDF. | `React 19` `TypeScript` `Recharts` `Neon` `Vercel` |
-| [**Portfolio Gestión Gerencial**](https://github.com/MauricioCastro16/portfolio-gestion-gerencial-micrositio) | Micrositio SPA estático con documentación Markdown, mapas conceptuales SVG interactivos y gráficos. | `Vue 3` `TypeScript` `elkjs` `Chart.js` `Vite` |
-| [**Plataforma GIS Web**](https://github.com/MauricioCastro16/plataforma-gis-web) | Sistema de información geográfica en tres capas con consultas espaciales WFS, filtrado geodésico y exportación PDF. | `React` `OpenLayers` `GeoServer` `PostGIS` `Docker` |
-| [**NetParking**](https://github.com/MauricioCastro16/netparking-gestion-estacionamientos) + [**Android**](https://github.com/MauricioCastro16/netparking-webview-wrapper) | Gestión multirol de estacionamientos (claims, Leaflet, QuestPDF) con cliente Android WebView y CI/CD en Render. | `ASP.NET Core MVC` `.NET 9` `Kotlin` `PostgreSQL` `Docker` |
-| [**Bienal Gestión Web**](https://github.com/MauricioCastro16/bienal-gestion-web) | Plataforma MVC con caché NodeCache, autenticación JWT, imágenes en Cloudinary y votación en tiempo real. | `SvelteKit` `Express` `MySQL` `Tailwind` |
-| [**Sistema de Gestión Vehicular**](https://github.com/MauricioCastro16/sistema-gestion-vehicular) | Aplicación SPA modular con enrutamiento cliente y calendario interactivo de turnos. | `React` `Bootstrap` `Vite` |
+| Proyecto | Qué resuelve y qué aporta |
+| :--- | :--- |
+| [**Dashboard KPIs Residencia**](https://github.com/MauricioCastro16/dashboard-kpis-residencia) | Centraliza indicadores clínicos y operativos de una residencia geriátrica con carga editable de datos, filtros por período y grupo, y exportación directa de informes en PDF. |
+| [**Portfolio Gestión Gerencial**](https://github.com/MauricioCastro16/portfolio-gestion-gerencial-micrositio) | Organiza evidencias académicas, rutas de aprendizaje y mapas conceptuales interactivos en un micrositio estático navegable y liviano. |
+| [**Plataforma GIS Web**](https://github.com/MauricioCastro16/plataforma-gis-web) | Permite consultar, filtrar espacialmente y exportar capas geográficas desde el navegador sobre una arquitectura containerizada de mapas y base espacial. |
+| [**NetParking**](https://github.com/MauricioCastro16/netparking-gestion-estacionamientos) + [**App Android**](https://github.com/MauricioCastro16/netparking-webview-wrapper) | Digitaliza la administración de playas de estacionamiento con gestión por roles, control de ingresos/egresos, tarifas, reportes y acceso móvil geolocalizado. |
+| [**Bienal Gestión Web**](https://github.com/MauricioCastro16/bienal-gestion-web) | Gestiona eventos artísticos, obras, perfiles y votación del público en tiempo real con publicación de imágenes optimizadas. |
+| [**Sistema de Gestión Vehicular**](https://github.com/MauricioCastro16/sistema-gestion-vehicular) | Agiliza el registro de vehículos y la coordinación de turnos mediante un calendario web interactivo. |
 
 </details>
 
@@ -177,13 +179,13 @@
 
 <br />
 
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| [**Decision Tree (C4.5) vs. Random Forest**](https://github.com/MauricioCastro16/Random-y-Decision-Tree-Comparacion) | Árbol C4.5 implementado desde cero (entropía, Gain Ratio, poda) evaluado frente a Random Forest con validación cruzada repetida. | `Python` `scikit-learn` `Graphviz` `Gradio` |
-| [**Visualización de Montos (Wilke)**](https://github.com/MauricioCastro16/wilke-amounts-visualization) | Pipeline de saneamiento sobre Properati y diagnóstico comparativo de gráficos bajo la taxonomía de Wilke. | `Python` `pandas` `Matplotlib` `Seaborn` |
-| [**Regresión Lineal Simple**](https://github.com/MauricioCastro16/regresion-lineal-simple) | Implementación desde cero de OLS, RSS, R², descenso del gradiente y MLE con normalización cambiaria vía API BCRA. | `Python` `NumPy` `pandas` `Matplotlib` |
-| [**Planificación de Capacidad UPNs**](https://github.com/MauricioCastro16/prediccion-carga-upns) | Modelo proyectivo de carga computacional con crecimiento escalonado y dashboards en gridspec. | `Python` `pandas` `NumPy` `Matplotlib` |
-| [**Simulación Inventario Monte Carlo**](https://github.com/MauricioCastro16/simulacion-inventario-montecarlo) | Motor de optimización con pruebas estadísticas multietapa, transformada inversa e intervalos de confianza en Excel. | `Python` `NumPy` `SciPy` `pandas` |
+| Proyecto | Qué resuelve y qué aporta |
+| :--- | :--- |
+| [**Decision Tree (C4.5) vs. Random Forest**](https://github.com/MauricioCastro16/Random-y-Decision-Tree-Comparacion) | Compara un árbol de decisión C4.5 construido desde cero frente a Random Forest bajo un protocolo reproducible de evaluación e interfaz interactiva para explorar reglas. |
+| [**Visualización de Montos (Wilke)**](https://github.com/MauricioCastro16/wilke-amounts-visualization) | Diagnostica buenas y malas prácticas de visualización de datos inmobiliarios contrastando gráficos claros frente a representaciones confusas o engañosas. |
+| [**Regresión Lineal Simple**](https://github.com/MauricioCastro16/regresion-lineal-simple) | Modela relaciones de precios inmobiliarios implementando los fundamentos estadísticos desde cero y normalizando monedas con cotizaciones oficiales en vivo. |
+| [**Planificación de Capacidad UPNs**](https://github.com/MauricioCastro16/prediccion-carga-upns) | Proyecta demanda computacional futura bajo escenarios escalonados para dimensionar infraestructura con soporte visual de métricas. |
+| [**Simulación Inventario Monte Carlo**](https://github.com/MauricioCastro16/simulacion-inventario-montecarlo) | Evalúa políticas de stock bajo incertidumbre validando distribuciones estadísticas y generando escenarios exportables para toma de decisiones. |
 
 </details>
 
@@ -192,13 +194,13 @@
 
 <br />
 
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| [**Pipeline de Integración Continua**](https://github.com/MauricioCastro16/pipeline-integracion-continua) | Stages secuenciales de tests unitarios/E2E, complejidad ciclomática y reportes asistidos por IA con Slack, Jira y Render. | `Jenkins` `Docker` `TypeScript` `SvelteKit` `Playwright` |
-| [**Control Cápsula de Seguridad OpenPLC**](https://github.com/MauricioCastro16/openplc-capsula-seguridad) | Lógica de seguridad crítica en diagramas de escalera IEC 61131-3 sobre Raspberry Pi Pico W y telemetría MQTT. | `OpenPLC` `CircuitPython` `MQTT` |
-| [**Simulación de Cohete IoT**](https://github.com/MauricioCastro16/simulacion-cohete-microcontrolador) | Control de motores stepper con máquina de estados de seguridad en tiempo real y telemetría remota. | `CircuitPython` `Raspberry Pi Pico W` `MQTT` |
-| [**Simulador Gestor de Memoria**](https://github.com/MauricioCastro16/simulador-gestor-memoria) | Emulador educativo de planificación Round Robin y particiones fijas empaquetado como ejecutable Windows. | `Python` `Tkinter` `PyInstaller` |
-| [**Parser XML-HTML**](https://github.com/MauricioCastro16/parser-xml-html) | Analizador léxico y sintáctico mediante expresiones regulares y gramáticas BNF con salida HTML. | `Python` `PLY` `Tkinter` |
+| Proyecto | Qué resuelve y qué aporta |
+| :--- | :--- |
+| [**Pipeline de Integración Continua**](https://github.com/MauricioCastro16/pipeline-integracion-continua) | Automatiza pruebas, análisis de calidad, despliegue continuo y reportes inteligentes conectados a herramientas de equipo para detectar fallos antes de producción. |
+| [**Control Cápsula de Seguridad OpenPLC**](https://github.com/MauricioCastro16/openplc-capsula-seguridad) | Implementa lógica de seguridad determinista sobre microcontrolador y sensores físicos con alertas visuales y telemetría remota en tiempo real. |
+| [**Simulación de Cohete IoT**](https://github.com/MauricioCastro16/simulacion-cohete-microcontrolador) | Coordina actuadores y estados de seguridad de vuelo en tiempo real enviando telemetría continua desde hardware embebido. |
+| [**Simulador Gestor de Memoria**](https://github.com/MauricioCastro16/simulador-gestor-memoria) | Facilita la comprensión de planificación de procesos y asignación de memoria mediante una simulación interactiva empaquetada para escritorio. |
+| [**Parser XML-HTML**](https://github.com/MauricioCastro16/parser-xml-html) | Valida y transforma documentos estructurados XML en salida HTML legible a partir de reglas léxicas y sintácticas formales. |
 
 </details>
 
@@ -207,14 +209,14 @@
 
 <br />
 
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| [**Complejidad — Números Sociales**](https://github.com/MauricioCastro16/complejidad-numeros-sociales) | Algoritmo ganador (1º puesto) mediante criba de suma de divisores en `O(n)` y decoradores de rendimiento. | `Python` |
-| [**Minimax, Backtracking y Greedy**](https://github.com/MauricioCastro16/backtracking-greedy-tateti) | Aplicación de escritorio con IA oponente basada en búsqueda Minimax con backtracking y heurística greedy. | `Python` `Tkinter` |
-| [**Series de Fourier**](https://github.com/MauricioCastro16/serie-fourier-octave) e [**Interpolación**](https://github.com/MauricioCastro16/metodos-interpolacion-matlab) | Integración simbólica, coeficientes de Fourier y algoritmos de Lagrange, Newton y splines cúbicos. | `Octave` `MATLAB` `SymPy` |
-| [**Galaxian Arcade**](https://github.com/MauricioCastro16/galaxian-arcade-pharo) | Juego arcade orientado a objetos con manejo de eventos Morphic y persistencia en CSV. | `Smalltalk` `Pharo` |
-| [**Contaminación Vehicular**](https://github.com/MauricioCastro16/analisis-contaminacion-vehicular) y [**Residuos**](https://github.com/MauricioCastro16/analisis-datos-residuos) | Patrón productor-consumidor en archivos binarios, arreglos 4D y matrices de agregación estadística. | `C++` `C` |
-| **Archivos** [**Temperaturas**](https://github.com/MauricioCastro16/temperaturas-data-visualization) y [**Escultores**](https://github.com/MauricioCastro16/procesador-datos-escultores) | Procesamiento de archivos binarios tipados y texto plano con registros anidados y reportes por consola. | `Pascal` `Free Pascal` |
+| Proyecto | Qué resuelve y qué aporta |
+| :--- | :--- |
+| [**Complejidad — Números Sociales**](https://github.com/MauricioCastro16/complejidad-numeros-sociales) | Resuelve la búsqueda de ciclos numéricos optimizando drásticamente el tiempo de cómputo y midiendo el desempeño algorítmico (1º puesto en competencia). |
+| [**Minimax, Backtracking y Greedy**](https://github.com/MauricioCastro16/backtracking-greedy-tateti) | Compara estrategias clásicas de búsqueda adversarial y heurísticas mediante un oponente automático en entorno de escritorio. |
+| [**Series de Fourier**](https://github.com/MauricioCastro16/serie-fourier-octave) e [**Interpolación Numérica**](https://github.com/MauricioCastro16/metodos-interpolacion-matlab) | Aproxima funciones y señales con cálculo simbólico y métodos numéricos clásicos acompañados de visualización interactiva. |
+| [**Galaxian Arcade**](https://github.com/MauricioCastro16/galaxian-arcade-pharo) | Aplica diseño orientado a objetos puro e interfaces basadas en eventos en un juego arcade con historial persistente de puntajes. |
+| [**Contaminación Vehicular**](https://github.com/MauricioCastro16/analisis-contaminacion-vehicular) y [**Análisis de Residuos**](https://github.com/MauricioCastro16/analisis-datos-residuos) | Procesa grandes volúmenes de registros binarios en memoria nativa para obtener estadísticas y agregaciones multidimensionales de alto rendimiento. |
+| **Archivos** [**Temperaturas**](https://github.com/MauricioCastro16/temperaturas-data-visualization) y [**Escultores**](https://github.com/MauricioCastro16/procesador-datos-escultores) | Valida, filtra y resume series históricas y registros estructurados sobre archivos binarios y de texto plano. |
 
 </details>
 
@@ -226,16 +228,16 @@
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
-## Stack Tecnológico
+## <img src="./assets/icons/cpu.svg" width="20" height="20" align="absmiddle" alt="" /> Stack Tecnológico
 
 <div align="center">
 
 **Lenguajes**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava%2Cswift&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava%2Cswift&theme=light" />
-  <img alt="Python, TypeScript, JavaScript, Kotlin, C++, C, C#, Java, Swift" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava%2Cswift&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava&theme=light" />
+  <img alt="Python, TypeScript, JavaScript, Kotlin, C++, C, C#, Java" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava&theme=light" />
 </picture>
 
 <br /><br />
@@ -243,9 +245,9 @@
 **Web & Frameworks**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cexpress%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cexpress%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=light" />
-  <img alt="Vue, React, SvelteKit, Node.js, Express, .NET, Prisma, Vite, Tailwind CSS, Three.js" src="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cexpress%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=light" />
+  <img alt="Vue, React, SvelteKit, Node.js, .NET, Prisma, Vite, Tailwind CSS, Three.js" src="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=light" />
 </picture>
 
 <br /><br />
@@ -253,14 +255,13 @@
 **Visión Artificial, Datos & Infraestructura**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure%2Clinux&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure%2Clinux&theme=light" />
-  <img alt="OpenCV, Qt, scikit-learn, Android Studio, PostgreSQL, MySQL, SQLite, Docker, Jenkins, GitHub Actions, Vercel, Azure, Linux" src="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure%2Clinux&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure&theme=light" />
+  <img alt="OpenCV, Qt, scikit-learn, Android Studio, PostgreSQL, MySQL, SQLite, Docker, Jenkins, GitHub Actions, Vercel, Azure" src="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure&theme=light" />
 </picture>
 
 <br /><br />
 
-![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-0284C7?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![CUDA & OpenCL](https://img.shields.io/badge/CUDA_%26_OpenCL-0EA5E9?style=flat-square&logo=nvidia&logoColor=white)
 ![DuckDB & LangChain](https://img.shields.io/badge/DuckDB_%C2%B7_LangChain_%C2%B7_RAG-0369A1?style=flat-square&logo=duckdb&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS_%26_OpenLayers-0284C7?style=flat-square&logo=postgresql&logoColor=white)
@@ -278,7 +279,7 @@
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
-## Actividad en GitHub
+## <img src="./assets/icons/activity.svg" width="20" height="20" align="absmiddle" alt="" /> Actividad en GitHub
 
 <div align="center">
 
