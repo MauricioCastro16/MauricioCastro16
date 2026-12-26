@@ -123,7 +123,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/projects/loomy.png" alt="Loomy — Probador virtual 3D y catálogo de moda circular" width="100%" /><br /><br />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/loomy.png" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/projects/loomy-light.png" />
+        <img src="./assets/projects/loomy-light.png" alt="Loomy — Probador virtual 3D y catálogo de moda circular" width="100%" />
+      </picture><br /><br />
       <strong>Loomy</strong><br />
       <sub>Plataforma de Moda Circular y Probador Virtual 3D · 2026</sub><br /><br />
       Ataca la incertidumbre de talle en el comercio textil combinando compra y alquiler de prendas con un probador virtual 3D en navegador, recomendación de talles por marca, panel de demanda para comercios y widget embebible para tiendas externas.<br /><br />
@@ -131,7 +135,13 @@
       <a href="https://mauriciocastro.vercel.app/d/2026-poster-conaiisi-loomy">Póster</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/MauricioCastro16/caba-property-price-advisor"><img src="./assets/projects/loompy.png" alt="LoomPy — Asesor de precios inmobiliarios en CABA" width="100%" /></a><br /><br />
+      <a href="https://github.com/MauricioCastro16/caba-property-price-advisor">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/loompy.png" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/loompy-light.png" />
+          <img src="./assets/projects/loompy-light.png" alt="LoomPy — Asesor de precios inmobiliarios en CABA" width="100%" />
+        </picture>
+      </a><br /><br />
       <a href="https://github.com/MauricioCastro16/caba-property-price-advisor"><strong>LoomPy — Asesor Inmobiliario CABA</strong></a><br />
       <sub>Ciencia de Datos, ML y Agentes Conversacionales · 2026</sub><br /><br />
       Respalda la fijación de precios al captar inmuebles en CABA: unifica y audita fuentes inmobiliarias y geoespaciales, estima rangos sugeridos incorporando texto de avisos y ofrece consultas analíticas, normativa y alertas con supervisión humana.<br /><br />
@@ -140,7 +150,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/projects/laboratorios.png" alt="Sistema de gestión operativa de laboratorios UTN" width="100%" /><br /><br />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/laboratorios.png" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/projects/laboratorios-light.png" />
+        <img src="./assets/projects/laboratorios-light.png" alt="Sistema de gestión operativa de laboratorios UTN" width="100%" />
+      </picture><br /><br />
       <strong>Gestión de Tareas e Incidencias (UTN)</strong><br />
       <sub>Operación Diaria de Laboratorios Académicos · 2026</sub><br /><br />
       Reemplaza la coordinación informal entre turnos de becarios por un registro operativo compartido: centraliza tareas por equipo, planos interactivos por sala, control de fallas, reservas, lectura QR y métricas de seguimiento.<br /><br />
@@ -148,7 +162,11 @@
       <a href="https://mauriciocastro.vercel.app/d/2026-poster-conaiisi-sistema-de-gestion-laboratorios">Póster</a>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/projects/vision-artificial.png" alt="Visión artificial aplicada a granos de arroz y semillas de algodón" width="100%" /><br /><br />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/vision-artificial.png" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/projects/vision-artificial-light.png" />
+        <img src="./assets/projects/vision-artificial-light.png" alt="Visión artificial aplicada a granos de arroz y semillas de algodón" width="100%" />
+      </picture><br /><br />
       <strong>Visión Artificial Agroindustrial — Desktop y Mobile</strong><br />
       <sub>Investigación Aplicada CInApTIC · 2024 – 2026</sub><br /><br />
       Automatiza el conteo y la medición morfológica de granos de arroz y semillas de algodón usando hardware accesible, reduciendo tiempos y subjetividad frente al calibre manual mediante captura guiada por sensores, segmentación automática y seguimiento en tiempo real.<br /><br />
@@ -236,8 +254,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava&theme=light" />
-  <img alt="Python, TypeScript, JavaScript, Kotlin, C++, C, C#, Java" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cc%2Ccs%2Cjava&theme=light" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack/languages-light.svg" />
+  <img alt="Python, TypeScript, JavaScript, Kotlin, C++, C, C#, Java" src="./assets/stack/languages-light.svg" />
 </picture>
 
 <br /><br />
@@ -246,8 +264,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=light" />
-  <img alt="Vue, React, SvelteKit, Node.js, .NET, Prisma, Vite, Tailwind CSS, Three.js" src="https://skillicons.dev/icons?i=vue%2Creact%2Csvelte%2Cnodejs%2Cdotnet%2Cprisma%2Cvite%2Ctailwind%2Cthreejs&theme=light" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack/web-light.svg" />
+  <img alt="Vue, React, SvelteKit, Node.js, .NET, Prisma, Vite, Tailwind CSS, Three.js" src="./assets/stack/web-light.svg" />
 </picture>
 
 <br /><br />
@@ -256,8 +274,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure&theme=light" />
-  <img alt="OpenCV, Qt, scikit-learn, Android Studio, PostgreSQL, MySQL, SQLite, Docker, Jenkins, GitHub Actions, Vercel, Azure" src="https://skillicons.dev/icons?i=opencv%2Cqt%2Csklearn%2Candroidstudio%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cjenkins%2Cgithubactions%2Cvercel%2Cazure&theme=light" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack/infra-light.svg" />
+  <img alt="OpenCV, Qt, scikit-learn, Android Studio, PostgreSQL, MySQL, SQLite, Docker, Jenkins, GitHub Actions, Vercel, Azure" src="./assets/stack/infra-light.svg" />
 </picture>
 
 <br /><br />
