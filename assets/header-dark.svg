@@ -112,8 +112,21 @@
       <circle cx="752" cy="98" r="44" fill="url(#orb-grad-d)" stroke="#0EA5E9" stroke-width="1.2" opacity="0.9" />
 
       <g class="float-a">
-        <rect x="734" y="80" width="36" height="36" rx="8" transform="rotate(45 752 98)" fill="#0D1D30" stroke="#38BDF8" stroke-width="1.6" />
-        <rect x="743" y="89" width="18" height="18" rx="4" transform="rotate(45 752 98)" fill="#0C4A6E" stroke="#7DD3FC" stroke-width="1.2" />
+        <rect x="724" y="70" width="56" height="56" rx="13" fill="#080E1A" stroke="#38BDF8" stroke-width="1.5" />
+        <g transform="translate(728, 74) scale(0.75)">
+          <g fill="#475569">
+            <circle cx="10" cy="12" r="2.1" />
+            <circle cx="24.5" cy="12" r="2.1" />
+            <circle cx="39.5" cy="12" r="2.1" />
+            <circle cx="24.5" cy="52" r="2.1" />
+            <circle cx="39.5" cy="52" r="2.1" />
+            <circle cx="54" cy="52" r="2.1" />
+          </g>
+          <circle cx="54" cy="12" r="3.4" fill="#38BDF8" />
+          <circle cx="10" cy="52" r="3.4" fill="#38BDF8" />
+          <path d="M9 44V20H14.5L21 32L27.5 20H33V44H28V28.5L21 40.5L14 28.5V44H9Z" fill="#F8FAFC" />
+          <path d="M54.5 26C53.2 22.4 50.2 20 46.2 20C40.5 20 36.8 24.8 36.8 32C36.8 39.2 40.5 44 46.2 44C50.2 44 53.2 41.6 54.5 38" fill="none" stroke="#38BDF8" stroke-width="4.8" stroke-linecap="round" />
+        </g>
       </g>
 
       <g class="float-b">
